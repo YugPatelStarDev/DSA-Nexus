@@ -347,4 +347,3 @@ NEXUS currently has no declared license. Add a suitable `LICENSE` file before al
 \<sub>END OF TRANSMISSION // NEXUS CORE ONLINE\</sub>
 
 \</div>
-
